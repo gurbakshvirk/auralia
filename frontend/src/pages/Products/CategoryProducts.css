@@ -1,0 +1,161 @@
+:root {
+  --bg-dark: #000;
+  --card-bg: #0f0f0f;
+  --border: rgba(255,255,255,0.15);
+  --accent: #e6f5b0;
+  --text-light: #fff;
+}
+
+/* PAGE */
+.products-page {
+  background: var(--bg-dark);
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.product-card .wishlist-iconn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 5;
+}
+.products-title {
+  text-align: center;
+  color: var(--accent);
+  font-size: 48px;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.products-grid {
+  max-width: 1200px;
+  margin: auto;
+  padding-inline: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* CARD */
+.product-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 10px;
+  text-align: center;
+  transition: 0.3s ease;
+  display: flex;
+  flex-direction: column;
+
+  position: relative;   /* ⭐ ADD THIS */
+
+
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+/* IMAGE */
+.product-image {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* STOCK BADGE */
+.stock-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 12px;
+  padding: 6px 10px;
+  font-weight: 600;
+}
+
+.stock-badge.in {
+  background: #e6f5b0;
+  color: black;
+}
+
+.stock-badge.out {
+  background: #ff5c5c;
+  color: white;
+}
+
+/* TEXT */
+.product-name h4 {
+  color: var(--text-light);
+  margin-top: 10px;
+}
+
+.product-price {
+  color: var(--text-light);
+  font-size: 16px;
+}
+
+/* BUTTONS */
+.product-actions {
+  margin-top: auto;
+}
+
+.view-btn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  background: var(--accent);
+  color: black;
+}
+
+.cart-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--accent);
+  color: black;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cart-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* STATES */
+.ap-loading,
+.ap-empty {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 40px;
+  color: white;
+}

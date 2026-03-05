@@ -1,0 +1,16 @@
+.reviews-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.reviews-table {
+  min-width: 700px;
+}
+
+@media (max-width: 768px) {
+  .btn,
+  .form-select {
+    width: 100%;
+    margin-bottom: 6px;
+  }
+}

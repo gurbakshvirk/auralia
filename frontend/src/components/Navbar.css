@@ -1,0 +1,626 @@
+/* ===============================
+   MAIN NAVBAR CONTAINER
+   Controls overall navbar layout
+================================ */
+.navbarr {
+  display: flex;                     /* Horizontal layout */
+  justify-content: space-between;    /* Space between logo & nav */
+  align-items: center;               /* Vertical centering */
+  height: 14vh;                      /* Navbar height */
+  gap:4rem;   
+  z-index: 999!important;
+  /* background-color: #17374c;          */
+}
+
+
+
+/* ===============================
+   LOGO STYLES
+================================ */
+.logo {
+  color: white !important;
+  font-size: 3rem;
+}
+
+/* Logo anchor & image */
+.logo a,
+.logo img {
+  color: white;
+}
+
+/* Remove underline from navbar links */
+.navbarr a {
+  text-decoration: none !important;
+}
+
+
+
+/* ===============================
+   NAV LIST BASE STYLES
+================================ */
+.nav-list {
+  gap: 3rem;
+}
+
+/* Individual nav links */
+.nav-links {
+  font-size: 1.6rem;
+  color: white;
+}
+
+/* Active navigation link */
+.active {
+  color: #e2f2b0;
+}
+
+/* Nav list layout */
+.nav-list {
+  display: flex;
+  align-items: center;
+}
+
+/* Align list items, logout button & links */
+.nav-list li,
+.nav-list .logout-btn,
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+
+
+/* ===============================
+   LOGOUT BUTTON
+================================ */
+.logout-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.6rem;
+  cursor: pointer;
+  padding: 0;
+  margin-top: 0px !important;
+}
+
+
+
+/* ===============================
+   HAMBURGER ICON
+================================ */
+.hamburger {
+  cursor: pointer;
+}
+
+/* Hamburger lines */
+.lines {
+  height: 0.3rem;
+  width: 2.5rem;
+  margin: 7px;
+  background-color: aliceblue;
+}
+
+
+
+/* ===============================
+   GLOBAL RESET
+================================ */
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+
+
+/* ===============================
+   SEARCH BAR WRAPPER
+================================ */
+.nav-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-container {
+  position: relative;
+}
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* Search icon inside input */
+.search-icon {
+  position: absolute;
+  left: 14px;
+  font-size: 1.2rem;
+  color: #e2f2b0;
+}
+
+
+
+/* ===============================
+   SEARCH INPUT
+================================ */
+.search-modern {
+  width: 260px;
+  padding: 8px 12px 8px 40px;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  outline: none;
+  /* background: #000000; */
+  font-size: 1.2rem;
+  color: #ffffff;
+  transition: all 0.25s ease;
+}
+
+/* Placeholder text */
+.search-modern::placeholder {
+  color: #808e8c;
+}
+
+/* Hover glow */
+.search-modern:hover {
+  box-shadow: 0 0 0 3px rgba(138, 79, 255, 0.60);
+}
+
+/* Focus glow */
+.search-modern:focus {
+  border-color: #e2f2b0;
+  box-shadow: 0 0 0 3px rgba(122, 58, 236, 0.25);
+}
+
+
+
+/* ===============================
+   SEARCH RESPONSIVENESS
+================================ */
+@media screen and (min-width: 992px) {
+  .search-modern {
+    width: 300px;
+    font-size: 1.25rem;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .search-modern {
+    width: 240px;
+    font-size: 1.1rem;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .search-modern {
+    width: 220px;
+    font-size: 1rem;
+    padding: 8px 10px 8px 36px;
+  }
+
+  .search-icon {
+    font-size: 1.1rem;
+    left: 12px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .search-modern {
+    width: 190px;
+  }
+}
+
+
+
+/* ===============================
+   SEARCH SUGGESTION DROPDOWN
+================================ */
+.search-suggestion-menu {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  width: 100%;
+  background: black;
+  border: 1px solid #e2f2b0;
+  border-radius: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  z-index: 1000;
+}
+
+.search-suggestion-menu li {
+  padding: 10px 14px;
+  border-bottom: 1px solid #333;
+  color: white;
+  font-size: 1.3rem;
+}
+
+.search-suggestion-menu li:last-child {
+  border-bottom: none;
+}
+
+.search-suggestion-menu li:hover {
+  background: #8b8888;
+  cursor: pointer;
+}
+
+.search-suggestion-menu a {
+  text-decoration: none;
+  color: white;
+  display: block;
+}
+
+
+
+/* ===============================
+   USER MENU ALIGNMENT
+================================ */
+.user-menu .dropdown-menu{
+  left:auto;     
+  right:0;     
+}
+
+
+
+/* ===============================
+   DROPDOWN MENU (DESKTOP)
+================================ */
+.nav-list .dropdown {
+  position: relative;
+}
+
+.nav-list .dropdown > a,
+.nav-list .dropdown > span {
+  cursor: pointer;
+  color: white;
+  font-size: 1.6rem;
+  display: inline-block;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  min-width: 180px;
+  background-color: #000 !important;
+  border-radius: 6px;
+  padding: 10px 0;
+  display: none;
+  z-index: 999;
+  border: 1px solid #e2f2b0 !important;
+}
+
+.dropdown-menu a {
+  color: white !important;
+}
+
+.dropdown-menu li {
+  list-style: none;
+  padding: 10px 20px;
+  white-space: nowrap;
+}
+
+.dropdown-menu li:hover {
+  background-color: #828189;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+
+
+/* ===============================
+   MOBILE NAV (≤580px)
+================================ */
+@media screen and (max-width: 580px) {
+
+  .logo a {
+    font-size: 3rem !important;
+  }
+
+  .mobile-icons{
+    display:flex !important;
+    align-items:center;
+    gap:1rem;
+  }
+
+  .search-container{
+    flex:1;               
+    max-width: 220px;      
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  /* Slide-in mobile menu */
+  .nav-list {
+    position: fixed;
+    top: 10vh;
+    left: 0;
+    width: 100vw;
+    height: calc(100vh - 10vh);
+    background-color: rgba(0, 0, 0, 0.95);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.5rem;
+    padding: 2rem 0;
+    transform: translateX(100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.35s ease, opacity 0.35s ease;
+    z-index: 999;
+  }
+
+  .nav-list.active {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  /* Mobile dropdown */
+  .dropdown-menu {
+    position: static;
+    width: 100%;
+    display: none;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+  }
+
+  .dropdown-menu li {
+    padding: 6px 0;
+    text-align: center;
+    font-size: 1.5rem;
+  }
+
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+}
+
+
+
+/* ===============================
+   MOBILE NAVBAR ADJUSTMENTS
+================================ */
+@media screen and (max-width:580px){
+
+  .navbarr{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding: 0 10px;
+  }
+
+  .logo{
+    margin-left: 0;
+    font-size: 2.4rem;
+    white-space: nowrap;
+  }
+
+  .search-modern{
+    width:100%;
+    max-width: 220px;
+  }
+}
+
+
+
+/* ===============================
+   DESKTOP VIEW (>580px)
+================================ */
+@media screen and (min-width: 581px) {
+
+  .logo {
+    padding-left: 50px;
+  }
+
+  .nav-list {
+    display: flex;
+    margin-left: auto;
+    margin-right: 2rem;
+  }
+
+  .hamburger {
+    display: none;
+  }
+}
+
+
+
+/* ===============================
+   NAV ITEMS & CART
+================================ */
+.nav-item {
+  font-size: 1.6rem;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+/* Logout button (redefined) */
+.logout-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.6rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  line-height: normal;
+}
+
+.logout-btn:hover {
+  background:#828189;
+  color:#e2f2b0;
+}
+
+/* Cart badge */
+.cart-badge {
+  background: #e2f2b0;
+  color: black;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  margin-left: 5px;
+}
+
+
+
+/* ===============================
+   MOBILE ICONS
+================================ */
+.mobile-icons {
+  display: none;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.icon-wrapper {
+  position: relative;
+  font-size: 2.2rem;
+  color: white;
+}
+
+.icon-badge {
+  position: absolute;
+  top: -11px;
+  right: -10px;
+  background: #e2f2b0;
+  color: black;
+  font-size: 1rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+
+
+/* Show icons on mobile */
+@media screen and (max-width: 580px) {
+  .mobile-icons {
+    display: flex;
+    margin-right: 1.2rem;
+  }
+}
+
+/* Hide icons on desktop */
+@media screen and (min-width: 581px) {
+  .mobile-icons {
+    display: none;
+  }
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+
+
+/* ===============================
+   EXTRA MOBILE TWEAKS
+================================ */
+@media screen and (max-width:580px){
+
+  .mobile-icons{
+    gap: 0.6rem!important;  
+    margin-right: 0rem;
+  }
+
+  .icon-wrapper{
+    font-size: 1.6rem; 
+  }
+
+  .icon-badge{
+    top: -8px;
+    right: -8px;
+    font-size: 0.8rem;
+    padding: 1px 5px;
+  }
+
+  .lines{
+    width: 20px;
+    height: 2px;
+    margin: 4px;
+  }
+
+  .logo a{
+    font-size: 2.2rem !important;
+  }
+
+  .navbarr{
+    height: 11vh;
+  }
+
+  .nav-list li{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .logout-btn{
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+
+/* ===============================
+   GENERAL NAV SPACING
+================================ */
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+/* Logout spacing */
+.nav-list li .logout-btn {
+  margin-left: 1rem;
+}
+
+
+
+/* ===============================
+   TABLET VIEW (768–1024px)
+================================ */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .nav-list {
+    gap: 1.5rem;
+  }
+
+  .nav-list li .logout-btn {
+    margin-left: 0.5rem;
+  }
+
+  .hero-sectionn {
+    display: flex;
+  }
+}
+
+
+
+/* ===============================
+   DESKTOP VIEW (>1024px)
+================================ */
+@media screen and (min-width: 1025px) {
+  .nav-list {
+    gap: 2rem;
+  }
+}

@@ -1,0 +1,134 @@
+.users-container {
+  padding: 20px;
+  background: #ab48a5;
+  border-radius: 12px;
+  color: white;
+}
+
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.btn-add {
+  background: black;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+  background: rgba(0,0,0,0.3);
+}
+
+.users-table th,
+.users-table td {
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 10px;
+}
+
+.role-select {
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.btn-delete {
+  background: #e60000;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.password-box {
+  display: flex;
+  gap: 6px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  border-radius: 12px;
+}
+
+.modal-box input,
+.modal-box select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-save {
+  background: green;
+  color: #fff;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn-cancel {
+  background: red;
+  color: #fff;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+
+  .users-container {
+    padding: 12px;
+  }
+
+  .users-header h2 {
+    font-size: 18px;
+  }
+
+  .btn-add {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+
+  .users-table {
+    font-size: 13px;
+  }
+
+  .password-box {
+    flex-direction: column;
+  }
+
+  .password-box button {
+    margin-top: 5px;
+  }
+}

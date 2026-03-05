@@ -1,0 +1,44 @@
+.dashboard-wrapper {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.chart-card {
+  background: rgba(0,0,0,0.85);
+  color: white;
+  border-radius: 14px;
+  padding: 20px;
+  min-height: 360px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+  overflow: hidden;
+}
+
+.chart-card h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-card {
+    width: 100%;
+  }
+}
+
+.apexcharts-canvas {
+  max-width: 100% !important;
+}
+
+.chart-card {
+  overflow-x: hidden;
+}

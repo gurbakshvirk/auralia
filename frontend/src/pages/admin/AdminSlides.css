@@ -1,0 +1,81 @@
+.slides-container {
+  padding: 20px;
+  color: white;
+}
+
+.slides-heading {
+  margin-bottom: 20px;
+}
+
+.slide-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 400px;
+}
+
+.slide-form input {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.slide-form button {
+  background: #65bbf0;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.slide-form button:hover {
+  background: #ffb703;
+  color: black;
+}
+
+.slides-grid {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 15px;
+}
+
+.slide-card {
+  background: rgba(0,0,0,0.5);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+.slide-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.delete-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: red;
+}
+
+@media (max-width: 768px) {
+  .slide-form {
+    width: 100%;
+  }
+
+  .slides-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,155 @@
+:root {
+  --bg-dark: #000;
+  --card-bg: #0f0f0f;
+  --border: rgba(255, 255, 255, 0.15);
+  --accent: #e6f5b0;
+  --text-light: #fff;
+  --muted: #aaa;
+}
+
+.orders-page {
+  background: var(--bg-dark);
+  min-height: 100vh;
+  padding: 0px 20px;
+}
+
+.orders-title {
+  text-align: center;
+  color: var(--accent);
+  font-size: 46px;
+  margin-bottom: 40px;
+}
+
+.orders-loading,
+.orders-error,
+.orders-empty {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 50px;
+}
+
+.order-card {
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 25px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 15px;
+}
+
+.order-header h4 {
+  color: var(--text-light);
+  margin-bottom: 4px;
+}
+
+.order-id {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.order-status {
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 0;
+  text-transform: uppercase;
+}
+
+.order-status.pending {
+  background: #f0ad4e;
+  color: #000;
+}
+
+.order-status.cancelled {
+  background: #dc3545;
+}
+
+.order-status.completed {
+  background: #5cb85c;
+  color: #000;
+}
+
+.order-items {
+  margin-top: 20px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding: 15px 0;
+}
+
+.order-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-right: 20px;
+}
+
+.order-item-info h5 {
+  color: var(--text-light);
+  margin-bottom: 4px;
+}
+
+.order-item-info p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.order-item-price {
+  margin-left: auto;
+  color: var(--accent);
+  font-size: 16px;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.order-footer h4 {
+  color: var(--accent);
+}
+
+.order-footer p {
+  color: var(--muted);
+}
+
+.cancel-order-btn {
+  background: transparent;
+  border: 1px solid red;
+  color: red;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+.cancel-order-btn:hover {
+  background: red;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .order-item-price {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .order-footer {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

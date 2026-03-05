@@ -1,0 +1,24 @@
+.low-stock-alert {
+  background: #ff4444;
+  color: white;
+  padding: auto;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  animation: pulse 1.3s infinite;
+  margin: auto;
+  width: auto;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 1;
+  }
+}

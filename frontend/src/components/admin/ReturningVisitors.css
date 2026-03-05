@@ -1,0 +1,56 @@
+/* Container */
+.rv-container {
+  color: #fff;
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+}
+
+/* Page title */
+.rv-page-title {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Table wrapper */
+.rv-table-wrapper {
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+/* Analytics table */
+.rv-analytics-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1e1e2f;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.rv-analytics-table th,
+.rv-analytics-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+  color: #fff;
+}
+
+.rv-analytics-table th {
+  background-color: #2b2b3e;
+  font-weight: 600;
+}
+
+.rv-analytics-table tr:hover {
+  background-color: #2f2f46;
+}
+
+.rv-no-data {
+  color: #aaa;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.rv-loading-text {
+  color: #00e0ff;
+  font-size: 1rem;
+}

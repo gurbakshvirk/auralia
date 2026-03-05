@@ -1,0 +1,83 @@
+.promo-slider-container {
+  padding: 20px;
+}
+
+.promo-title {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.promo-form {
+  margin-top: 10px;
+  padding: 15px;
+  background: #111;
+  border-radius: 10px;
+  max-width: 600px;
+  color: #fff;
+}
+
+.promo-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.promo-add-btn {
+  background: #65bbf0;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #000;
+  font-weight: bold;
+}
+
+.promo-add-btn:hover {
+  background: #4aa3d3;
+}
+
+.promo-list {
+  margin-top: 25px;
+  list-style: none;
+  padding: 0;
+}
+
+.promo-item {
+  margin-bottom: 15px;
+  background: #222;
+  padding: 12px;
+  border-radius: 10px;
+  color: #fff;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.promo-delete-btn {
+  background: #ff3b3b;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+}
+
+.promo-delete-btn:hover {
+  background: #e52d2d;
+}
+
+@media (max-width: 600px) {
+  .promo-item {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .promo-form {
+    max-width: 100%;
+  }
+}
